@@ -166,14 +166,15 @@ pqc-secure-comm/
 
 ## License & Copyright
 
-Copyright © 2026 Akarsh Sujay Kumar. All rights reserved.
+Copyright © 2026 Akarsh Sujay Kumar, Akshithaa K Ballal, Ananya R, and Devraj M P. All rights reserved.
 
-This project and all associated source code, algorithms, and documentation are proprietary software owned exclusively by Akarsh Sujay Kumar.
+This project and all associated source code, algorithms, and documentation are proprietary software owned jointly by the authors listed above.
 
-No individual or entity may copy, reproduce, duplicate, modify, distribute, publish, deploy, or commercially exploit this software in whole or in part without the prior written permission of the copyright holder.
+No individual or entity may copy, reproduce, duplicate, modify, distribute, publish, deploy, or commercially exploit this software in whole or in part without the prior written permission of all copyright holders.
+
 
 See the [LICENSE](LICENSE) and [NOTICE](NOTICE) files for complete proprietary terms and conditions.
 
 For licensing inquiries, academic citation, or authorized permissions:
-- **Author**: Akarsh Sujay Kumar
-- **Contact**: `akarshsujaykumar.23is@saividya.ac.in`
+- **Author**: Akarsh Sujay Kumar, Akshithaa K Ballal, Ananya R, and Devraj M P
+- **Contacts**: `akarshsujaykumar.23is@saividya.ac.in`,`akshithaakballal.23is@saividya.ac.in`,`ananyar.23is@saividya.ac.in`,`devrajmp.23is@saividya.ac.in`
